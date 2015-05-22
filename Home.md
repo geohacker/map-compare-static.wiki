@@ -12,9 +12,6 @@
 #### Kolhapur
 ![kolhapur](https://cloud.githubusercontent.com/assets/371666/7769117/3029dc48-009f-11e5-84f5-2bcc00aed363.png)
 
-#### Ambala
-![ambala](https://cloud.githubusercontent.com/assets/371666/7769119/304317bc-009f-11e5-8ee7-c255b3788c49.png)
-
 #### Tirupati
 ![tirupati](https://cloud.githubusercontent.com/assets/371666/7769120/30437d06-009f-11e5-9fbd-75d0b728ba1e.png)
 
