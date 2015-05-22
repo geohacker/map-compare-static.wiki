@@ -3,12 +3,6 @@
 #### Bangalore
 ![bangalore india](https://cloud.githubusercontent.com/assets/371666/7769115/302235c4-009f-11e5-9adc-57ff2edd0f92.png)
 
-#### Durgapur
-![durg](https://cloud.githubusercontent.com/assets/371666/7769113/301f64ca-009f-11e5-97f6-a4a56d5fa332.png)
-
-#### Mathura
-![mathura](https://cloud.githubusercontent.com/assets/371666/7769112/301d7af2-009f-11e5-851d-1aea1466bd36.png)
-
 #### Kolhapur
 ![kolhapur](https://cloud.githubusercontent.com/assets/371666/7769117/3029dc48-009f-11e5-84f5-2bcc00aed363.png)
 
