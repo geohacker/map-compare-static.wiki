@@ -1,8 +1,7 @@
 ### I compared OpenStreetMap to Google Maps for a bunch of Indian cities.
 
 #### Chandigarh
-![](![screen shot 2015-07-10 at 15 23 35](https://cloud.githubusercontent.com/assets/371666/8616292/bc19d156-2717-11e5-82f4-bb28d475517d.png)
-)
+![screen shot 2015-07-10 at 15 23 35](https://cloud.githubusercontent.com/assets/371666/8616292/bc19d156-2717-11e5-82f4-bb28d475517d.png)
 
 #### Bangalore
 ![bangalore india](https://cloud.githubusercontent.com/assets/371666/7769115/302235c4-009f-11e5-9adc-57ff2edd0f92.png)
